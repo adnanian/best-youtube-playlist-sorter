@@ -1,0 +1,22 @@
+[[source]]
+url = "https://pypi.org/simple"
+verify_ssl = true
+name = "pypi"
+
+[packages]
+flask = "*"
+flask-cors = "*"
+google-auth = "*"
+google-auth-oauthlib = "*"
+google-auth-httplib2 = "*"
+google-api-python-client = "*"
+python-dotenv = "*"
+psycopg2-binary = "*"
+werkzeug = "*"
+importlib-metadata = "*"
+gunicorn = "*"
+
+[dev-packages]
+
+[requires]
+python_version = "3.12.6"
